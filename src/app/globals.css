@@ -1,0 +1,105 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-border: var(--border);
+  --font-serif: var(--font-playfair), Georgia, serif;
+  --font-sans: var(--font-jakarta), system-ui, sans-serif;
+  --font-telugu: var(--font-telugu), serif;
+}
+
+:root {
+  --background: #fdf8f0;
+  --foreground: #261310;
+  --card: #fffdf8;
+  --card-foreground: #261310;
+  --primary: #6d1d26;
+  --primary-foreground: #fdf8f0;
+  --secondary: #f5ead8;
+  --secondary-foreground: #4a151b;
+  --accent: #c89b3c;
+  --accent-foreground: #1e0d0a;
+  --muted: #f2e5d0;
+  --muted-foreground: #6b534b;
+  --border: #e5d3b3;
+}
+
+.dark {
+  --background: #140b0b;
+  --foreground: #f7efe2;
+  --card: #1e1011;
+  --card-foreground: #f7efe2;
+  --primary: #d4af37;
+  --primary-foreground: #1a0b0c;
+  --secondary: #2b1518;
+  --secondary-foreground: #f7efe2;
+  --accent: #8c2531;
+  --accent-foreground: #fdf8f0;
+  --muted: #261315;
+  --muted-foreground: #cbb89d;
+  --border: #3f291a;
+}
+
+html {
+  scroll-behavior: smooth;
+  overflow-x: clip;
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+  overflow-x: clip;
+}
+
+/* Luxury Temple Silk & Kolam Subtle Background Pattern */
+.bg-temple-pattern {
+  background-image: radial-gradient(
+      circle at 1px 1px,
+      color-mix(in srgb, var(--accent) 18%, transparent) 1px,
+      transparent 0
+    ),
+    radial-gradient(
+      circle at 13px 13px,
+      color-mix(in srgb, var(--primary) 10%, transparent) 1px,
+      transparent 0
+    );
+  background-size: 26px 26px;
+}
+
+.gold-gradient-text {
+  background: linear-gradient(135deg, #b8860b 0%, #e6c15a 45%, #c89b3c 70%, #8b5a14 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.dark .gold-gradient-text {
+  background: linear-gradient(135deg, #f3d778 0%, #d4af37 50%, #fbe79d 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.temple-card-shadow {
+  box-shadow: 0 10px 30px -10px rgba(109, 29, 38, 0.12),
+    0 4px 12px -4px rgba(200, 155, 60, 0.15);
+}
+
+.dark .temple-card-shadow {
+  box-shadow: 0 12px 32px -10px rgba(0, 0, 0, 0.55),
+    0 2px 10px -2px rgba(212, 175, 55, 0.12);
+}
