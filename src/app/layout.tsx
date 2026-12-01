@@ -50,7 +50,7 @@ export const metadata: Metadata = {
     "Mysore Pak",
     "Bobbatlu",
     "Chekkalu",
-    "Tirupati sweets",
+    "Nellore sweets",
   ],
   openGraph: {
     title: "Sri Venkateswara Ruchulu — Traditional Andhra Sweets & Snacks",

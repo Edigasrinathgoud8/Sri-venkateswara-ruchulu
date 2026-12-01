@@ -395,7 +395,7 @@ export function CartDrawer() {
                         id="checkout-city"
                         type="text"
                         required
-                        placeholder="e.g., Tirupati"
+                        placeholder="e.g., Nellore"
                         value={form.city}
                         onChange={(e) => updateField("city", e.target.value)}
                         className={`w-full px-3.5 py-2.5 text-sm rounded-xl border bg-background text-foreground placeholder:text-muted-foreground/70 focus:outline-none focus:ring-2 focus:ring-amber-500/50 ${
@@ -424,7 +424,7 @@ export function CartDrawer() {
                         type="text"
                         inputMode="numeric"
                         maxLength={6}
-                        placeholder="517501"
+                        placeholder="524001"
                         value={form.pincode}
                         onChange={(e) => updateField("pincode", e.target.value)}
                         className={`w-full px-3.5 py-2.5 text-sm rounded-xl border bg-background text-foreground placeholder:text-muted-foreground/70 focus:outline-none focus:ring-2 focus:ring-amber-500/50 ${

@@ -12,6 +12,7 @@ import {
 import { TempleDivider } from "@/components/TemplePattern";
 import {
   BUSINESS_EMAIL,
+  BUSINESS_LOCATION,
   DISPLAY_PHONE,
   WHATSAPP_URL,
 } from "@/lib/utils";
@@ -129,7 +130,7 @@ export default function ContactPage() {
               Daily: 8:00 AM – 9:00 PM
             </p>
             <p className="text-xs text-muted-foreground mt-1">
-              Tirupati, Andhra Pradesh • Pan-India Shipping
+              {BUSINESS_LOCATION} • Pan-India Shipping
             </p>
           </div>
         </div>
@@ -225,14 +226,16 @@ export default function ContactPage() {
                   Sri Venkateswara Ruchulu Kitchen
                 </h2>
                 <p className="text-xs text-muted-foreground">
-                  Tirupati, Andhra Pradesh 517501
+                  {BUSINESS_LOCATION}
                 </p>
               </div>
             </div>
             <div className="flex-1 min-h-[260px] sm:min-h-[340px]">
               <iframe
-                title="Sri Venkateswara Ruchulu Location - Tirupati, Andhra Pradesh"
-                src="https://maps.google.com/maps?q=Tirupati,%20Andhra%20Pradesh&t=&z=13&ie=UTF8&iwloc=&output=embed"
+                title={`Sri Venkateswara Ruchulu Location - ${BUSINESS_LOCATION}`}
+                src={`https://maps.google.com/maps?q=${encodeURIComponent(
+                  BUSINESS_LOCATION
+                )}&t=&z=13&ie=UTF8&iwloc=&output=embed`}
                 className="w-full h-full min-h-[260px] sm:min-h-[340px] border-0"
                 loading="lazy"
                 referrerPolicy="no-referrer-when-downgrade"

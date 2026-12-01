@@ -4,6 +4,7 @@ import { Phone, Mail, MapPin, MessageCircle } from "lucide-react";
 import { BrandCrest, TempleArchBorder } from "@/components/TemplePattern";
 import {
   BUSINESS_EMAIL,
+  BUSINESS_LOCATION,
   DISPLAY_PHONE,
   WHATSAPP_URL,
 } from "@/lib/utils";
@@ -116,7 +117,7 @@ export function Footer() {
             </a>
             <div className="flex items-start gap-2.5 text-sm text-[#E2D4C0]/90">
               <MapPin className="w-4 h-4 text-amber-400 shrink-0 mt-0.5" />
-              <span>Temple Town Kitchen, Tirupati, Andhra Pradesh 517501</span>
+              <span>Family Kitchen, {BUSINESS_LOCATION}</span>
             </div>
             <a
               href={WHATSAPP_URL}
