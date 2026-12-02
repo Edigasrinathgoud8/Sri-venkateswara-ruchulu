@@ -89,6 +89,11 @@ export function ProductCard({
           </h3>
           <span className="font-serif text-lg font-bold text-[#6D1D26] dark:text-amber-400 shrink-0">
             {formatPrice(product.price)}
+            {product.unit && (
+              <span className="text-xs font-sans font-medium text-muted-foreground">
+                /{product.unit}
+              </span>
+            )}
           </span>
         </div>
 

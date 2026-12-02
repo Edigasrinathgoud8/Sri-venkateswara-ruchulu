@@ -7,6 +7,7 @@ export interface Product {
   category: ProductCategory;
   price: number;
   weight: string;
+  unit?: string;
   shortDescription: string;
   ingredients: string[];
   image: string;
@@ -21,23 +22,40 @@ export const PRODUCTS: Product[] = [
     name: "Arisalu",
     teluguName: "అరిసెలు",
     category: "Traditional Sweets",
-    price: 280,
-    weight: "500g Pack",
+    price: 400,
+    weight: "1 kg",
+    unit: "kg",
     shortDescription:
-      "Sun-soaked rice flour & organic Godavari jaggery discs, slow-pressed in pure cow ghee and coated with toasted sesame seeds.",
-    ingredients: ["Raw Rice Flour", "Organic Jaggery", "Pure Cow Ghee", "White Sesame", "Cardamom"],
+      "Sun-soaked rice flour & organic Godavari jaggery discs, slow-pressed to golden perfection and coated with toasted sesame seeds.",
+    ingredients: ["Raw Rice Flour", "Organic Jaggery", "Groundnut Oil", "White Sesame", "Cardamom"],
     image: "/images/products/arisalu.jpg",
     featured: true,
     festiveSpecial: true,
     badge: "Signature Heritage",
   },
   {
+    id: "ghee-arisalu",
+    name: "Ghee Arisalu",
+    teluguName: "నెయ్యి అరిసెలు",
+    category: "Traditional Sweets",
+    price: 650,
+    weight: "1 kg",
+    unit: "kg",
+    shortDescription:
+      "Rich festive rice flour & organic Godavari jaggery discs, slow-pressed in pure cow ghee and coated with toasted sesame seeds.",
+    ingredients: ["Raw Rice Flour", "Organic Jaggery", "Pure Cow Ghee", "White Sesame", "Cardamom"],
+    image: "/images/products/arisalu.jpg",
+    festiveSpecial: true,
+    badge: "Pure Cow Ghee",
+  },
+  {
     id: "boondi-laddu",
     name: "Boondi Laddu",
     teluguName: "బూందీ లడ్డు",
     category: "Traditional Sweets",
-    price: 260,
-    weight: "500g Pack",
+    price: 420,
+    weight: "1 kg",
+    unit: "kg",
     shortDescription:
       "Temple-style golden pearl boondi steeped in saffron cardamom syrup, studded with ghee-roasted cashews and plump raisins.",
     ingredients: ["Besan", "Pure Ghee", "Cashews", "Raisins", "Green Cardamom", "Saffron"],
@@ -51,8 +69,9 @@ export const PRODUCTS: Product[] = [
     name: "Mysore Pak",
     teluguName: "మైసూర్ పాక్",
     category: "Traditional Sweets",
-    price: 320,
-    weight: "500g Pack",
+    price: 400,
+    weight: "1 kg",
+    unit: "kg",
     shortDescription:
       "Rich, melt-in-the-mouth golden gram flour fudge handcrafted in generous pure desi ghee with a delicate honeycomb crumb.",
     ingredients: ["Fine Gram Flour", "Pure Desi Ghee", "Cane Sugar", "Cardamom"],
@@ -66,8 +85,9 @@ export const PRODUCTS: Product[] = [
     name: "Bobbatlu",
     teluguName: "బొబ్బట్లు",
     category: "Traditional Sweets",
-    price: 250,
-    weight: "500g (6 Pcs)",
+    price: 11,
+    weight: "1 Piece",
+    unit: "piece",
     shortDescription:
       "Paper-thin golden flatbreads generously stuffed with aromatic chana dal & jaggery poornam, griddled in clarified butter.",
     ingredients: ["Chana Dal", "Organic Jaggery", "Wheat Flour", "Pure Ghee", "Nutmeg & Cardamom"],
@@ -81,8 +101,9 @@ export const PRODUCTS: Product[] = [
     name: "Kaja",
     teluguName: "మడత కాజా",
     category: "Traditional Sweets",
-    price: 240,
-    weight: "500g Pack",
+    price: 450,
+    weight: "1 kg",
+    unit: "kg",
     shortDescription:
       "Crisp multi-layered Godavari Madatha Kaja, fried to flaky golden perfection and dipped in light fragrant sugar glaze.",
     ingredients: ["Refined Flour", "Pure Ghee", "Sugar Syrup", "Cardamom Essence"],
@@ -96,8 +117,9 @@ export const PRODUCTS: Product[] = [
     name: "Dry Fruits Laddu",
     teluguName: "డ్రై ఫ్రూట్స్ లడ్డు",
     category: "Traditional Sweets",
-    price: 450,
-    weight: "500g Pack",
+    price: 850,
+    weight: "1 kg",
+    unit: "kg",
     shortDescription:
       "Wholesome, naturally sweetened energy spheres packed with roasted almonds, pistachios, cashews, figs, and Medjool dates.",
     ingredients: ["Dates", "Almonds", "Cashews", "Pistachios", "Figs", "Pure Ghee"],
@@ -110,8 +132,9 @@ export const PRODUCTS: Product[] = [
     name: "Coconut Laddu",
     teluguName: "కొబ్బరి లడ్డు",
     category: "Traditional Sweets",
-    price: 230,
-    weight: "500g Pack",
+    price: 420,
+    weight: "1 kg",
+    unit: "kg",
     shortDescription:
       "Freshly grated tender coconut slow-simmered with organic jaggery and fragrant elaichi for a soft, juicy bite.",
     ingredients: ["Fresh Grated Coconut", "Jaggery / Cane Sugar", "Cardamom", "Ghee"],

@@ -187,7 +187,7 @@ export default function HomePage() {
                 href="/products"
                 className="w-full min-[420px]:w-auto inline-flex items-center justify-center gap-2.5 px-6 sm:px-7 py-3 sm:py-3.5 rounded-full bg-amber-400 hover:bg-amber-300 text-[#1E0B0D] font-bold text-sm sm:text-base shadow-lg shadow-amber-950/40 transition-all hover:scale-[1.02]"
               >
-                Explore All 17 Delicacies
+                Explore All {PRODUCTS.length} Delicacies
                 <ArrowRight className="w-4 h-4 shrink-0" />
               </Link>
               <a
@@ -278,7 +278,7 @@ export default function HomePage() {
             href="/products"
             className="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-6 sm:px-8 py-3 sm:py-3.5 rounded-full border-2 border-[#6D1D26] dark:border-amber-400 text-[#6D1D26] dark:text-amber-300 hover:bg-[#6D1D26] hover:text-[#FDF8F0] dark:hover:bg-amber-400 dark:hover:text-[#1A0B0C] font-semibold text-sm transition-all"
           >
-            View Complete Menu (All 17 Items)
+            View Complete Menu (All {PRODUCTS.length} Items)
             <ArrowRight className="w-4 h-4 shrink-0" />
           </Link>
         </div>

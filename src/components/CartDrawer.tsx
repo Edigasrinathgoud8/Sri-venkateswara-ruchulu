@@ -164,7 +164,7 @@ export function CartDrawer() {
                     {step === "checkout" ? "Delivery Details" : "Your Order"}
                   </h2>
                   <p className="text-xs text-amber-200/80">
-                    {totalItems} {totalItems === 1 ? "pack" : "packs"} • Direct
+                    {totalItems} {totalItems === 1 ? "item" : "items"} • Direct
                     Family Kitchen Order
                   </p>
                 </div>
@@ -238,6 +238,7 @@ export function CartDrawer() {
                             </h4>
                             <p className="text-xs text-muted-foreground">
                               {product.weight} • {formatPrice(product.price)}
+                              {product.unit ? `/${product.unit}` : ""}
                             </p>
                           </div>
                           <button
@@ -296,7 +297,7 @@ export function CartDrawer() {
                   {/* Compact Order Summary Strip */}
                   <div className="p-3.5 rounded-xl bg-secondary/60 border border-amber-500/30 text-xs space-y-1">
                     <div className="flex items-center justify-between font-semibold text-foreground">
-                      <span>Order Summary ({totalItems} packs)</span>
+                      <span>Order Summary ({totalItems} {totalItems === 1 ? "item" : "items"})</span>
                       <span className="text-[#6D1D26] dark:text-amber-400 font-bold">
                         {formatPrice(subtotal)}
                       </span>

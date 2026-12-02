@@ -70,7 +70,7 @@ export default function ProductsPage() {
           </h1>
           <TempleDivider />
           <p className="text-sm sm:text-base text-[#E5D3B3]/85 max-w-2xl mx-auto">
-            Choose quantities across all 17 authentic Andhra varieties and place
+            Choose quantities across all {PRODUCTS.length} authentic Andhra varieties and place
             your order directly on WhatsApp in one click.
           </p>
         </div>
@@ -185,7 +185,7 @@ export default function ProductsPage() {
               }}
               className="px-6 py-2.5 rounded-full bg-[#6D1D26] dark:bg-amber-500 text-[#FDF8F0] dark:text-[#1A0B0C] text-sm font-semibold cursor-pointer"
             >
-              Show All 17 Products
+              Show All {PRODUCTS.length} Products
             </button>
           </div>
         ) : (

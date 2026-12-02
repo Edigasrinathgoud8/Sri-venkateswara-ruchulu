@@ -8,6 +8,7 @@ import {
   DISPLAY_PHONE,
   WHATSAPP_URL,
 } from "@/lib/utils";
+import { PRODUCTS } from "@/data/products";
 
 export function Footer() {
   return (
@@ -51,7 +52,7 @@ export function Footer() {
                   href="/products"
                   className="hover:text-amber-300 transition-colors"
                 >
-                  All 17 Sweets & Snacks
+                  All {PRODUCTS.length} Sweets & Snacks
                 </Link>
               </li>
               <li>
